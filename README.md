@@ -52,42 +52,74 @@ Perfil técnico en formación, con experiencia práctica en docencia, proyectos 
 
 | Área | Herramientas y conocimientos |
 | --- | --- |
-| Robótica y electrónica | Arduino, electrónica básica, sensores, actuadores, robótica educativa |
-| Computación y sistemas | Raspberry Pi, Linux, hardware |
+| Robótica y electrónica | Arduino, C/C++, PCA9685, sensores HC-SR04, servomotores, electrónica básica |
+| Computación y sistemas | Raspberry Pi 5, Linux/Debian, SSH, VNC, redes LAN, Samba/SMB, systemd, self-hosting |
 | Desarrollo web | HTML5, CSS3, JavaScript, Bootstrap 5.3, GitHub Pages |
 | Diseño y fabricación digital | Tinkercad, PrusaSlicer, impresión 3D FDM con Ender 3 Pro |
+| Automatización y software | Git y GitHub, Docker Compose, n8n, Telegram Bot API; Ollama y Whisper en evaluación |
 | Educación y resolución de problemas | Enseñanza tecnológica, troubleshooting, comunicación técnica |
 
 ## Proyectos y actividades destacadas
 
-### CyberDeck
+Fichas compactas del ecosistema QuasarPunk. La documentación técnica detallada vive en cada repositorio.
+
+### Robótica y hardware
 
 <table width="100%" cellpadding="8">
 <tr>
-<td width="88" align="center" valign="middle"><img src="assets/icons/cyberdeck.svg" width="64" height="64" alt="Icono de CyberDeck"></td>
+<td width="88" align="center" valign="middle"><img src="assets/thumb-cobot-dog.png" width="76" height="76" alt="Fotografía del prototipo Cobot Dog"></td>
 <td valign="top">
-<strong>Computadora portátil modular basada en Raspberry Pi 5.</strong><br>
-Proyecto de experimentación con computación portátil, Linux e integración de hardware.<br>
-<sub><strong>Tecnologías:</strong> Raspberry Pi 5 · Linux · Hardware · Computación modular</sub><br>
-<sub><strong>Estado:</strong> En desarrollo · Sin repositorio público</sub>
+<strong>Cobot Dog — Robot cuadrúpedo educativo</strong><br>
+Robot construido con Arduino UNO, servomotores SG90 y piezas impresas en 3D para enseñar programación, electrónica y robótica en Punto Digital. El firmware documenta marcha diagonal experimental, detección ultrasónica y saludo interactivo.<br>
+<sub><strong>Tecnologías:</strong> Arduino UNO · C/C++ · PCA9685 · HC-SR04 · Servomotores · Impresión 3D</sub><br>
+<sub><strong>Estado:</strong> Prototipo construido · Validación física pendiente</sub><br>
+<a href="https://github.com/QuasarPunk/COBOT-DOG-MK-I">Ver repositorio</a>
 </td>
 </tr>
 </table>
 
-### Nube local — Raspberry Pi 5
+<table width="100%" cellpadding="8">
+<tr>
+<td width="88" align="center" valign="middle"><img src="assets/icons/cyberdeck.svg" width="64" height="64" alt="Icono de Dorsett CyberDeck"></td>
+<td valign="top">
+<strong>Dorsett — CyberDeck</strong><br>
+Computadora modular basada en Raspberry Pi 5, orientada a la computación portátil, la autonomía tecnológica y la integración de servicios locales. Ya operan SSH, escritorio remoto WayVNC, tablet reutilizada como pantalla, red LAN y almacenamiento Samba.<br>
+<sub><strong>Tecnologías:</strong> Raspberry Pi 5 · Linux · SSH · WayVNC · Samba/SMB · LAN</sub><br>
+<sub><strong>Estado:</strong> En desarrollo · Subsistemas operativos · Modo NOMAD pendiente de validación</sub><br>
+<a href="https://github.com/QuasarPunk/dorsett-cyberdeck">Ver repositorio</a>
+</td>
+</tr>
+</table>
+
+### Software e infraestructura IT
+
+<table width="100%" cellpadding="8">
+<tr>
+<td width="88" align="center" valign="middle"><img src="assets/icons/social-hub.svg" width="64" height="64" alt="Icono representativo de SocialHub"></td>
+<td valign="top">
+<strong>SocialHub — Gestor inteligente de redes sociales</strong><br>
+Sistema modular y self-hosted para centralizar y automatizar la gestión de contenidos mediante workflows, inteligencia artificial y supervisión humana. El prototipo 0.1 integra n8n, Telegram, clasificación editorial y borradores asistidos con Ollama en desarrollo.<br>
+<sub><strong>Tecnologías:</strong> n8n · Docker Compose · Telegram Bot API · JavaScript · Ollama · Whisper</sub><br>
+<sub><strong>Estado:</strong> En desarrollo · Prototipo 0.1 · Etapas 1–4.1 completadas</sub><br>
+<a href="https://github.com/QuasarPunk/Social_Hub">Ver repositorio</a>
+</td>
+</tr>
+</table>
 
 <table width="100%" cellpadding="8">
 <tr>
 <td width="88" align="center" valign="middle"><img src="assets/icons/nube-local.svg" width="64" height="64" alt="Icono de Nube local"></td>
 <td valign="top">
-<strong>Infraestructura informática local basada en Raspberry Pi 5.</strong><br>
-Explora servicios propios, almacenamiento y acceso a recursos digitales dentro de una red local.<br>
-<sub><strong>Estado:</strong> En desarrollo · Documentación técnica pendiente</sub>
+<strong>Nube local — Raspberry Pi 5</strong><br>
+Infraestructura local de almacenamiento compartido y servicios propios dentro de una red LAN. Comparte base física y de red con Dorsett CyberDeck; esta ficha conserva su enfoque en servicios y acceso a recursos.<br>
+<sub><strong>Tecnologías:</strong> Raspberry Pi 5 · Linux · Samba/SMB · LAN</sub><br>
+<sub><strong>Estado:</strong> En desarrollo · Documentación en el repositorio de Dorsett</sub><br>
+<a href="https://github.com/QuasarPunk/dorsett-cyberdeck/blob/main/docs/NETWORKING.md">Ver documentación relacionada</a>
 </td>
 </tr>
 </table>
 
-### Desarrollo web — Sitios publicados
+### Desarrollo web
 
 Resultados concretos y funcionales en Web Development.
 
@@ -99,7 +131,7 @@ Resultados concretos y funcionales en Web Development.
 Sitio institucional de Ecoaldea Lamat que presenta la comunidad y sus fundamentos de permacultura en una página adaptable.<br>
 <sub><strong>Tecnologías:</strong> HTML5 · CSS3 · JavaScript · GitHub Pages</sub><br>
 <sub><strong>Estado:</strong> Publicado · Funcional</sub><br>
-<a href="https://quasarpunk.github.io/Ecoaldea-Lamat-Official/">Ver sitio</a> · <a href="https://github.com/QuasarPunk/Ecoaldea-Lamat-Official">Repositorio</a>
+<a href="https://quasarpunk.github.io/Ecoaldea-Lamat-Official/">Ver sitio</a> · <a href="https://github.com/QuasarPunk/Ecoaldea-Lamat-Official">Ver repositorio</a>
 </td>
 </tr>
 </table>
@@ -112,20 +144,21 @@ Sitio institucional de Ecoaldea Lamat que presenta la comunidad y sus fundamento
 Sitio institucional de una cooperativa de bioconstrucción con cinco páginas, galería de trabajos y formulario de contacto.<br>
 <sub><strong>Tecnologías:</strong> HTML5 · CSS3 · Bootstrap 5.3 · JavaScript · GitHub Pages</sub><br>
 <sub><strong>Estado:</strong> Publicado · Funcional</sub><br>
-<a href="https://quasarpunk.github.io/WebSite--RucaChapad/index.html">Ver sitio</a> · <a href="https://github.com/QuasarPunk/WebSite--RucaChapad">Repositorio</a>
+<a href="https://quasarpunk.github.io/WebSite--RucaChapad/index.html">Ver sitio</a> · <a href="https://github.com/QuasarPunk/WebSite--RucaChapad">Ver repositorio</a>
 </td>
 </tr>
 </table>
 
-### Diseño e impresión 3D
+### Educación y fabricación digital
 
 <table width="100%" cellpadding="8">
 <tr>
 <td width="88" align="center" valign="middle"><img src="assets/icons/impresion-3d.svg" width="64" height="64" alt="Icono de diseño e impresión 3D"></td>
 <td valign="top">
-<strong>Actividad docente en Punto Digital · 2026–Actualidad</strong><br>
+<strong>Diseño e impresión 3D — Punto Digital · 2026–Actualidad</strong><br>
 Enseñanza de diseño tridimensional y fabricación digital mediante modelado 3D, preparación de archivos e impresión FDM.<br>
-<sub><strong>Herramientas:</strong> Tinkercad · PrusaSlicer · Ender 3 Pro</sub>
+<sub><strong>Herramientas:</strong> Tinkercad · PrusaSlicer · Ender 3 Pro</sub><br>
+<sub><strong>Estado:</strong> Actividad docente en curso</sub>
 </td>
 </tr>
 </table>
